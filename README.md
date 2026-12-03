@@ -7,9 +7,7 @@ Founder and product leader with 9+ years owning product end to end. These days I
 | Product | What it does | My role | Live |
 |---|---|---|---|
 | **Lexeria.ai** | Legal SaaS for Mexican law firms: OCR, deadlines pulled from documents and a case chat that cites its sources. The AI only proposes changes as diffs, and a lawyer approves each one. | Designer & main builder | [lexeria.ai](https://lexeria.ai) |
-| **Orquest** | A suite of products, three of them in production. 
-**Overture**: AI landing-page builder that drafts a full site (copy, images, palette) from a description of the business, editable afterwards. 
-**Studio**: multi-tenant content platform for in-house marketing teams that learns what works and drafts the next post in the brand's voice; its scheduler reads the provider's state and never re-publishes, so a retry can't create a duplicate. 
+| **Orquest** | A suite of products, three of them in production. **Overture**: AI landing-page builder that drafts a full site (copy, images, palette) from a description of the business, editable afterwards.**Studio**: multi-tenant content platform for in-house marketing teams that learns what works and drafts the next post in the brand's voice; its scheduler reads the provider's state and never re-publishes, so a retry can't create a duplicate. 
 **Maestro**: productized software development with fixed scope, price and date. | Designer & main builder | [orquest.io](https://orquest.io) |
 | **Atribu** | All-in-one concierge for hotels: partner experiences, guest requests, bookings and payments (Stripe Connect) in one tool, with a Claude support chat. | Designer & main builder | [atribu.co](https://atribu.co) |
 | **Trigguer** | Operating system for Mexican companies of 10–50 people: team, projects, documents and clients in one place. | Designer & main builder | [trigguer.com](https://trigguer.com) |
