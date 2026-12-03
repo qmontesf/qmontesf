@@ -1,4 +1,4 @@
-### Hi, I'm Quetzal 👋
+### Hi, I'm Quetzal 
 
 Founder and product leader with 9+ years owning product end to end. These days I design, build and ship AI products myself with Claude Code. 500 Startups alumni · Forbes México "30 Promesas" (2019). Trilingual (ES · EN · FR), based in France.
 
