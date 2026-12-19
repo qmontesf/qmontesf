@@ -12,7 +12,7 @@ Founder and product leader with 9+ years owning product end to end. These days I
 | **Trigguer** | Operating system for Mexican companies of 10–50 people: team, projects, documents and clients in one place. | Designer & main builder | [trigguer.com](https://trigguer.com) |
 | **LUMA HUB** | Website for a creative space in San Luis Potosí. | Designer & builder | [lumahubmx.com](https://lumahubmx.com) |
 
-> Source code for these products is private. Happy to walk through the product, architecture and code on a call.
+> Source code for these products is private; I can share a written walkthrough of the product and architecture on request.
 
 ### Open source
 
@@ -20,7 +20,7 @@ Founder and product leader with 9+ years owning product end to end. These days I
 
 ### Before this
 
-- **Head of Product & Operations, Zeladon (SalesBlue)**: shipped AI agents and a read-only MCP connector to production data.
+- **Head of Product & Operations, Zeladon**: shipped AI agents and a read-only MCP connector to production data.
 - **CEO & Co-Founder, AXEND**: fintech investment platform (500 Startups portfolio). Led a team of up to 20 and redesigned onboarding to a 12.6% visitor-to-investor conversion with 4.6% annual churn.
 
 ### How I work
